@@ -1,0 +1,80 @@
+/* General banner styling */
+.landing-page {
+  display: flex;
+  flex-direction: column; /* Stack text and image vertically by default */
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+  background-color: #f4f9f9;
+  min-height: 100vh;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .landing-page {
+      flex-direction: row; /* Side by side layout on larger screens */
+      text-align: left;
+  }
+}
+
+.text-section {
+  flex: 1;
+  padding: 20px;
+  background: radial-gradient(circle at left, rgba(39, 174, 96, 0.3), transparent 70%);
+  border-radius: 15px;
+}
+
+.heading {
+  font-size: 2.2em;
+  margin-bottom: 10px;
+}
+
+@media (min-width: 768px) {
+  .heading {
+      font-size: 2.8em;
+      margin-bottom: 20px;
+  }
+}
+
+.description {
+  margin-bottom: 30px; /* Add space between description and button */
+  line-height: 1.6;
+}
+
+.image-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image {
+  max-width: 100%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Button styling */
+.cta-btn {
+  display: inline-block;
+  background-color: #27ae60;
+  color: white;
+  padding: 15px 30px;
+  border-radius: 30px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-decoration: none;
+  margin-top: 20px;
+}
+
+.cta-btn:hover {
+  background-color: #219150;
+}
+
+@media (min-width: 768px) {
+  .cta-btn {
+      font-size: 1.4rem;
+      padding: 20px 40px;
+  }
+}
